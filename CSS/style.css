@@ -1,18 +1,50 @@
+body {
+    background-color: gray;
+}
+
+.container {
+
+height: 98vh;
+color:white
+background color:lightyellow;
+border: 1px solid black;
+padding: 0,5em;
+display: flex;
+flex-direction: row;
+flex-wrap: wrap-reverse;
+justify-content: flex-start;
+}
 
 
+.item {
+ border: 1px solid black
+ padding: 0,5em;
+ margin: 0,5em;
+ display: inline-block;
+}
 
 
+.item-1 {
+ background-color: blue;
+ 
+}
 
+.item-2 {
+ background-color:green;
+ width: 100px;
+ }
 
+.item-3 {
+ background-color:red;
+ height: 100px;
+ 
+}
 
-
-
-
-
-
-
-
-
+.item-4 {
+ background-color:blueviolet;
+ width: 200px;
+ 
+}
 
 
 .item-5 {
